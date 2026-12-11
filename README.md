@@ -1,11 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f5132,100:20c997&height=180&section=header&text=Lavina%20Jeswani&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=AI%20Data%20Annotator%20|%20Visual%20%26%20Multimodal%20Evaluation%20|%20Data%20QA&descSize=16&descAlignY=58" width="100%" />
+  <img src="banner.png" alt="Lavina Jeswani Banner" width="100%" />
 </div>
+
+<br/>
 
 <p align="center">
   <a href="https://linkedin.com/in/lavinasahijwani28/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:sahijwani.lavina28@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=<YOUR-GITHUB-USERNAME>&label=Profile%20Views&color=198754&style=for-the-badge" alt="Profile Views"/>
+  <img src="https://komarev.com/ghpvc/?username=lavinasahijwani28&label=Profile%20Views&color=198754&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 ---
@@ -93,12 +95,3 @@ Bilingual **AI Data Annotator & Data Quality Assurance Specialist** with a Compu
 - 🥇 **Ranked 6th / 1,000** — *Hack-o-Octa (Oct 2023)* — Team Lead
 - 🏅 **Ranked 14th / 700** — *HackNWin (Mar 2024)* — Team Lead & Developer Community Participant
 - 🎓 **Sophia College (Autonomous), Ajmer** *(2011 – 2013)*
-
----
-
-### 📊 GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=<YOUR-GITHUB-USERNAME>&show_icons=true&theme=default&title_color=0f5132&icon_color=198754&border_color=d1e7dd" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=<YOUR-GITHUB-USERNAME>&layout=compact&theme=default&title_color=0f5132&border_color=d1e7dd" height="165" />
-</p>
