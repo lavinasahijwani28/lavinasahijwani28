@@ -1,14 +1,13 @@
 <div align="center">
-  <img src="banner.png" alt="Lavina Jeswani Banner" width="100%" />
+
+# Lavina Jeswani
+**AI Data Annotator • Image & Multimodal Evaluation • Data Quality Assurance**
+
+<a href="https://linkedin.com/in/lavinasahijwani28/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:sahijwani.lavina28@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=lavinasahijwani28&label=Profile%20Views&color=198754&style=for-the-badge" alt="Profile Views"/>
+
 </div>
-
-<br/>
-
-<p align="center">
-  <a href="https://linkedin.com/in/lavinasahijwani28/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:sahijwani.lavina28@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=lavinasahijwani28&label=Profile%20Views&color=198754&style=for-the-badge" alt="Profile Views"/>
-</p>
 
 ---
 
